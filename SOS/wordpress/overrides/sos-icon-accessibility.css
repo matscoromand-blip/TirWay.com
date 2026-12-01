@@ -1,0 +1,18 @@
+/* TIRWAY SOS icon accessibility */
+button#twsos-launch {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+button#twsos-launch:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #082333, 0 0 0 6px #082333;
+}
+
+@media (forced-colors: active) {
+  button#twsos-launch:focus-visible {
+    outline-color: Highlight;
+    box-shadow: none;
+  }
+}
